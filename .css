@@ -1,0 +1,29 @@
+* {
+  margin: 0; /*Remover as margens padrão do navegador*/
+  padding: 0; /*Remove os preenchimentos padrão do navegador*/
+  box-sizing: border-box; /*Garante que bordas não aumentem o tamanho dos elementos*/
+  font-family: Arial, Helvetica, sans-serif;
+}
+html    {
+  background-color: #fff7f7; /*Cor de fundo para toda a página*/
+}
+body {
+  display: flex; /*Usa flexbox para layout*/
+  flex-direction: column; /*Organiza os elementos em coluna*/
+  align-items: center; /*Centraliza os itens horizontalmente*/
+  padding: 20px; /*Adiciona espaçamento interno*/
+}
+.save{
+    background-color: black;
+    color: white;
+    border-radius: 15px;
+    padding: 10px 20px; 
+    border: none;
+    cursor: pointer;
+}
+.save:hover {
+  transition: all 0.3s ease; /*Adiciona uma transição suave para a transformação e cor de fundo*/
+  transform: translateY(-2px); 
+  background-color: #333; /*Cor de fundo mais escura ao passar o mouse*/
+  cursor: pointer;
+}
